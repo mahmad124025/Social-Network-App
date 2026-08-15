@@ -22,3 +22,7 @@ A Facebook-inspired social network simulation built in C++ using Object-Oriented
 2. Compile: `g++ main.cpp SocialNetworkApp.cpp -o output`
 3. Make sure `Users.txt`, `Pages.txt`, `Posts.txt`, and `Comments.txt` are in the same directory
 4. Run: `./output`
+
+## Contributors
+- Muhammad Ahmad (me)
+- Muhammad Ahmad (project partner)
