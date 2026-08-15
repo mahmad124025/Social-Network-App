@@ -1,6 +1,6 @@
 # Social Network App
 
-A Facebook-inspired social network simulation built in C++ using Object-Oriented Programming — implements custom classes for Users, Pages, Posts, Comments, and Dates, with manual dynamic memory management (no STL containers).
+A Facebook-inspired social network simulation built in C++ using Object-Oriented Programming, developed with a project partner — implements custom classes for Users, Pages, Posts, Comments, and Dates with manual dynamic memory management (no STL containers).
 
 ## Features
 - User accounts with friend lists and liked pages (dynamic arrays)
